@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- 브라우저 탭에 보이는 제목 -->
+<title>Gildong Hong</title>
+<!-- 검색 결과에 보이는 한 줄 소개 -->
+<meta name="description" content="Gildong Hong, Assistant Professor of Mathematics at Example University. Analytic number theory.">
+
+<!-- 글꼴: Tinos(Times 계열), 한글 이름용 Noto Serif KR -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tinos:ital,wght@0,400;0,700;1,400&family=Noto+Serif+KR:wght@400&display=swap">
+
+<!-- 수식: $...$ 안에 LaTeX를 쓰면 수식으로 바뀜 -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+
+<style>
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 24px; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+  body {
+    margin: 0;
+    background: #ffffff;
+    color: #111111;
+    font: 16px/1.45 Tinos, "Times New Roman", serif;
+  }
+  a { color: #1a3fa0; }
+  a:hover { color: #0d2466; }
+  a:focus-visible { outline: 2px solid #1a3fa0; outline-offset: 2px; }
+
+  .page { max-width: 760px; margin: 0 auto; padding: 40px 24px 56px; }
+
+  /* ---------- 머리 부분 ---------- */
+  header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 24px 32px; }
+  header .info { flex: 1 1 360px; min-width: 0; }
+  h1 { margin: 0 0 6px; font-size: 34px; line-height: 1.15; font-weight: 700; }
+  h1 .ko { font-family: "Noto Serif KR", serif; font-weight: 400; font-size: 20px; color: #555555; white-space: nowrap; }
+  header p { margin: 12px 0 0; }
+  header p:first-of-type { margin-top: 0; }
+  .photo { width: 120px; height: 150px; flex: none; object-fit: cover; background: #eceef1; }
+  .photo.empty { display: flex; align-items: center; justify-content: center; font: 12px system-ui, sans-serif; color: #555555; }
+  hr { border: 0; border-top: 1px solid #bbbbbb; margin: 22px 0 20px; }
+
+  /* ---------- 자기소개 상자 ---------- */
+  .about { background: #f2f4f7; padding: 20px 24px; }
+  .about h2 { margin: 0 0 8px; font-size: 18px; }
+  .about p { margin: 0 0 10px; font-size: 17px; line-height: 1.5; }
+  .about p:last-child { margin-bottom: 0; }
+
+  /* ---------- 탭 메뉴 ---------- */
+  nav.tabs { display: flex; flex-wrap: wrap; gap: 0 28px; margin-top: 20px; border-bottom: 1px solid #bbbbbb; font-size: 17px; }
+  nav.tabs a { padding: 12px 0 10px; margin-bottom: -1px; text-decoration: none; border-bottom: 2px solid transparent; }
+  nav.tabs a:hover, nav.tabs a.active { border-bottom-color: #1a3fa0; }
+
+  /* ---------- 본문 항목 ---------- */
+  section h2 { margin: 24px 0 6px; font-size: 20px; }
+  section h3 { margin: 0 0 4px; font-size: 16px; font-style: italic; font-weight: 400; }
+  ol, ul { margin: 0; padding-left: 24px; }
+  li { margin-bottom: 4px; }
+  ol + h3 { margin-top: 12px; }
+  .top { margin: 8px 0 0; text-align: right; font-size: 13px; }
+  footer { margin-top: 24px; font-size: 13px; color: #555555; }
+
+  @media (max-width: 520px) {
+    .page { padding-top: 28px; }
+    h1 { font-size: 30px; }
+    .photo { width: 96px; height: 120px; order: -1; }
+    .about { padding: 16px 18px; }
+    nav.tabs { gap: 0 20px; }
+  }
+</style>
+</head>
+<body id="top">
+<div class="page">
+
+  <!-- =====================================================
+       1. 이름, 소속, 연락처, 링크, 사진
+       ===================================================== -->
+  <header>
+    <div class="info">
+      <h1>Gildong Hong <span class="ko">홍길동</span></h1>
+      <p>Assistant Professor<br>Department of Mathematics<br>Example University</p>
+      <p>Office: Room 000, Mathematics Building<br>Email: gildong.hong [at] example.edu</p>
+      <!-- href="#" 부분을 실제 주소로 바꾸세요. CV는 cv.pdf를 함께 올리면 됩니다 -->
+      <p><a href="cv.pdf">CV</a> · <a href="#">arXiv</a> · <a href="#">Google Scholar</a> · <a href="#">MathSciNet</a></p>
+    </div>
+    <!-- 사진: photo.jpg를 index.html과 같은 곳에 올리면 자동으로 보입니다 -->
+    <img class="photo" src="photo.jpg" alt="Gildong Hong"
+         onerror="this.outerHTML='<div class=&quot;photo empty&quot;>Photo</div>'">
+  </header>
+
+  <hr>
+
+  <!-- =====================================================
+       2. 자기소개
+       ===================================================== -->
+  <section class="about" id="about">
+    <h2>About me</h2>
+    <p>I am an assistant professor in the Department of Mathematics at Example University. Before coming here I was a postdoctoral fellow at Another University, and I received my Ph.D. from Example Graduate School in 2022. I work in analytic number theory, and I enjoy problems where statistics and arithmetic meet.</p>
+    <p>I am happy to talk with students interested in number theory. Office hours this semester: Tuesdays and Thursdays, 2–3 pm.</p>
+  </section>
+
+  <!-- =====================================================
+       3. 탭 메뉴: href="#..." 가 아래 section의 id와 같아야 이동합니다
+       ===================================================== -->
+  <nav class="tabs" aria-label="Sections">
+    <a href="#research">Research</a>
+    <a href="#papers">Papers</a>
+    <a href="#teaching">Teaching</a>
+    <a href="#talks">Talks</a>
+  </nav>
+
+  <!-- 연구 분야 -->
+  <section id="research">
+    <h2>Research interests</h2>
+    <p style="margin:0">Families of $L$-functions and the statistics of their zeros, especially low-lying zeros; moments of $L$-functions over function fields; equidistribution of Hecke eigenvalues in short intervals.</p>
+  </section>
+
+  <!-- 논문: <li> 한 줄이 논문 하나. 새 논문은 맨 위에 추가하세요 -->
+  <section id="papers">
+    <h2>Papers</h2>
+    <h3>Preprints</h3>
+    <ol>
+      <li><i>Low-lying zeros in families of quadratic twists</i> (with A. Kim). Preprint, 2025. <a href="#">arXiv</a></li>
+      <li><i>An equidistribution theorem for Hecke eigenvalues in short intervals</i>. Submitted, 2025. <a href="#">arXiv</a></li>
+    </ol>
+    <h3>Publications</h3>
+    <ol>
+      <li><i>Moments of $L(\tfrac12,\chi)$ over function fields</i> (with B. Lee and C. Park). Journal name, to appear. <a href="#">arXiv</a></li>
+      <li><i>Integers $n \le x$ with $\omega(n)=k$ in arithmetic progressions</i>. Journal name 12 (2024), 101–134. <a href="#">pdf</a></li>
+      <li><i>A note on Farey fractions and Ford circle packings</i>. Journal name 8 (2022), 45–58. <a href="#">pdf</a></li>
+    </ol>
+    <p class="top"><a href="#top">↑ Back to top</a></p>
+  </section>
+
+  <!-- 강의 -->
+  <section id="teaching">
+    <h2>Teaching</h2>
+    <ul>
+      <li>Fall 2026 — MATH 341, Elementary Number Theory (<a href="#">course page</a>)</li>
+      <li>Spring 2026 — MATH 221, Linear Algebra</li>
+      <li>Fall 2025 — MATH 102, Calculus II</li>
+    </ul>
+  </section>
+
+  <!-- 강연 -->
+  <section id="talks">
+    <h2>Talks</h2>
+    <ul>
+      <li>Dec 2026 — Number Theory Seminar, Example University</li>
+      <li>Oct 2026 — Analytic Number Theory Workshop, Example Institute</li>
+      <li>May 2025 — Algebra and Number Theory Colloquium, Another University</li>
+    </ul>
+    <p class="top"><a href="#top">↑ Back to top</a></p>
+  </section>
+
+  <!-- 고칠 때마다 날짜를 바꿔 주세요 -->
+  <footer>Last updated: December 2026</footer>
+</div>
+
+<!-- 수식 렌더링 -->
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  // 수식 바꾸기
+  if (window.renderMathInElement) {
+    renderMathInElement(document.body, {
+      delimiters: [
+        { left: '$$', right: '$$', display: true },
+        { left: '$', right: '$', display: false }
+      ],
+      throwOnError: false
+    });
+  }
+
+  // 지금 보고 있는 항목의 탭에 밑줄 표시
+  var tabs = document.querySelectorAll('nav.tabs a');
+  if (!('IntersectionObserver' in window)) return;
+  var observer = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (!entry.isIntersecting) return;
+      tabs.forEach(function (a) {
+        a.classList.toggle('active', a.getAttribute('href') === '#' + entry.target.id);
+      });
+    });
+  }, { rootMargin: '-30% 0px -60% 0px' });
+  tabs.forEach(function (a) {
+    var target = document.querySelector(a.getAttribute('href'));
+    if (target) observer.observe(target);
+  });
+});
+</script>
+</body>
+</html>
