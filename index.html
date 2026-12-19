@@ -21,6 +21,14 @@
   html { scroll-behavior: smooth; scroll-padding-top: 24px; }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
+   /* ---------- 학력 ---------- */
+  .edu { list-style: none; padding: 0; }
+  .edu li { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 0 16px; margin-bottom: 10px; }
+  .edu .years, .edu .detail { color: #555555; }
+  @media (max-width: 520px) {
+    .edu li { grid-template-columns: minmax(0, 1fr); }
+  }
+
   body {
     margin: 0;
     background: #ffffff;
@@ -109,6 +117,7 @@
        ===================================================== -->
   <nav class="tabs" aria-label="Sections">
     <a href="#research">Research</a>
+    <a href="#education">Education</a>
     <a href="#papers">Papers</a>
     <a href="#talks">Talks</a>
     <a href="#reading">Reading</a>
@@ -118,6 +127,22 @@
   <section id="research">
     <h2>Research interests</h2>
     <p style="margin:0">Mod-$p$ and $p$-adic Langlands, $p$-adic Hodge theory, Galois deformations, Algebraic Geometry</p>
+  </section>
+
+  <!-- 학력: <li> 한 덩어리가 학위 하나. 최근 학위를 맨 위에 쓰세요 -->
+  <section id="education">
+    <h2>Education</h2>
+    <ul class="edu">
+      <li>
+        <span class="years">2025 – 2027 (Expected)</span>
+        <span>M.S. in Mathematical Sciences, Ulsan National Institute of Science and Technology</span>
+      </li>
+      <li>
+        <span class="years">2021 – 2025</span>
+        <span>B.S. in Mathematical Sciences, Ulsan National Institute of Science and Technology</span>
+      </li>
+    </ul>
+    <p class="top"><a href="#top">↑ Back to top</a></p>
   </section>
 
   <!-- 논문: <li> 한 줄이 논문 하나. 새 논문은 맨 위에 추가하세요 -->
